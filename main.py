@@ -13,7 +13,7 @@ def show_employees():
     for employee in employees:
         print(employee)
 
-add_employee("Sanjay", 25000)
-add_employee("Rahul", 30000)
+add_employee("Sanjay", 26000)
+add_employee("Rahul", 40000)
 
 show_employees()
